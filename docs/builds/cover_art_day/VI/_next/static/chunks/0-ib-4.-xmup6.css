@@ -1,0 +1,30 @@
+._1hm8sb30{align-items:center;gap:var(--jhqn1x3);flex-direction:row;display:flex;overflow:hidden}
+._1hm8sb31{transition-property:color;transition-duration:.2s;transition-timing-function:ease-in-out}
+._1hm8sb32{color:var(--_1nfc5st7m);white-space:nowrap;text-overflow:ellipsis;max-width:100%;overflow:hidden}
+._1hm8sb33{color:var(--_1nfc5st7u)}
+._1hm8sb34{color:var(--_1nfc5st7k);white-space:nowrap;text-overflow:ellipsis;max-width:100%;overflow:hidden}
+@media (min-width:0) and (max-width:767.98px){._1hm8sb30{align-items:flex-start;gap:var(--jhqn1x3);flex-direction:column}._1hm8sb32{font-size:var(--jhqn1x8);line-height:1.5}._1hm8sb33{display:none}._1hm8sb34{font-size:var(--jhqn1x9);font-family:var(--da39a9);line-height:1.4}._1hm8sb34:lang(ja){font-family:var(--da41a1)}._1hm8sb34:lang(ko){font-family:var(--da42a1)}._1hm8sb34:lang(zh-CN){font-family:var(--da43a1)}._1hm8sb34:lang(zh-TW){font-family:var(--da44a1)}}
+@keyframes qp5g6h3{0%{opacity:0;transform:translateY(0)}to{opacity:1;transform:translateY(var(--qp5g6h2))}}
+.qp5g6h4{max-width:var(--jhqn1x18);-webkit-user-select:none;user-select:none;flex-grow:1;justify-content:space-between}
+.qp5g6h4 svg{transition:transform .2s cubic-bezier(.42,0,.58,0)}
+.qp5g6h4[data-state=open] svg{transform:rotate(180deg)}
+.qp5g6h5{color:var(--_1nfc5st7k);padding:var(--jhqn1xc);padding-bottom:var(--jhqn1xb)}
+.qp5g6h6{--qp5g6h2:calc(var(--jhqn1xg) * -1);opacity:0;background-color:var(--_1nfc5st7d);border-radius:var(--foundry-global-border-radius-300-7c6d4daf);backdrop-filter:blur(25px);width:var(--jhqn1x1c);height:var(--jhqn1x1d);max-height:calc(var(--radix-select-content-available-height) - var(--jhqn1xc));will-change:transform opacity;z-index:8004;animation-name:qp5g6h3;animation-duration:.2s;animation-timing-function:cubic-bezier(.42,0,.58,0);animation-fill-mode:forwards;overflow:hidden;transform:translateY(0)}
+.qp5g6h7{width:100%;height:100%}
+.qp5g6h8{gap:var(--jhqn1x3);padding:var(--jhqn1xc);flex-direction:column;padding-top:0;display:flex}
+.qp5g6h9{--qp5g6h0:var(--_1nfc5st7k);--qp5g6h1:var(--_1nfc5st7l);padding:var(--jhqn1x6) var(--jhqn1x6);border-radius:var(--jhqn1x7);grid-column-gap:var(--jhqn1x7);background-color:var(--_1nfc5st7r);cursor:pointer;outline-width:var(--jhqn1x2);outline-style:solid;outline-color:#0000;grid-template-rows:min-content min-content;grid-template-columns:min-content 1fr;justify-content:flex-start;align-items:flex-end;transition:background .3s ease-in-out;display:grid}
+.qp5g6h9:focus-visible{outline-color:var(--_1nfc5st7e);outline-offset:calc(var(--jhqn1x2) * -1)}
+.qp5g6h9:hover{outline-color:#0000}
+.qp5g6h9[data-highlighted]{background-color:var(--_1nfc5st7s)}
+.qp5g6h9[data-state=checked]{--qp5g6h0:var(--_1nfc5st80);--qp5g6h1:var(--_1nfc5st81);background-color:var(--_1nfc5st7z)}
+.qp5g6ha{width:auto;height:var(--jhqn1xh);aspect-ratio:1;object-fit:contain;border-radius:var(--jhqn1x5);background-color:var(--_1nfc5st16);grid-area:1/1/span 2}
+.qp5g6hb{text-overflow:ellipsis;white-space:nowrap;-webkit-line-clamp:1;transition:color .3s ease-in-out;overflow:hidden}
+.qp5g6hc{color:var(--qp5g6h0);grid-area:1/2}
+.qp5g6hd{color:var(--qp5g6h1);grid-area:2/2;align-self:flex-start}
+@media (min-width:0) and (max-width:767.98px){.qp5g6h6{--qp5g6h2:-16px;width:calc(100vw - var(--jhqn1xi))}}
+._1l3p2a60{padding:var(--jhqn1xc);flex-direction:row;align-items:center;width:100%;display:flex}
+._1l3p2a61{justify-content:flex-start;align-items:center;gap:var(--jhqn1xb);flex-direction:row;flex-grow:1;display:flex}
+._1l3p2a62{justify-content:flex-end;align-items:center;gap:var(--jhqn1x9);flex-direction:row;display:flex}
+@media (min-width:768px){._1l3p2a60{margin:var(--jhqn1xb);padding:var(--jhqn1xb) var(--jhqn1xc);background:var(--_1nfc5st7d);border-radius:var(--foundry-global-border-radius-300-7c6d4daf);width:calc(100% - var(--jhqn1xb) * 2);backdrop-filter:blur(50px);margin-top:0;transition-property:background;transition-duration:.2s;transition-timing-function:ease-in-out}._1l3p2a62{min-width:var(--jhqn1x14)}._1l3p2a62:has(.qp5g6h4){min-width:var(--jhqn1x1c)}}
+@media (min-width:0) and (max-width:767.98px){._1l3p2a62{width:100%}}
+@media (min-width:0) and (max-width:767.98px) and (orientation:landscape){._1l3p2a62{justify-content:center}}

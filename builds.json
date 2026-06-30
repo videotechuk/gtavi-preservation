@@ -1,0 +1,35 @@
+{
+  "landingPort": 8080,
+  "builds": [
+    {
+      "id": "cover_art_day",
+      "name": "Cover Art Day",
+      "date": "2026-06-23",
+      "tag": "Cover art reveal",
+      "description": "The GTA VI site as it appeared on cover-art reveal day. The earliest capture in the archive.",
+      "port": 8099,
+      "serverDir": "builds/cover_art_day/mirror",
+      "thumb": "landing/assets/thumbs/cover_art_day.png"
+    },
+    {
+      "id": "june_24",
+      "name": "June 24",
+      "date": "2026-06-24",
+      "tag": "Pre pre-order",
+      "description": "The site on June 24, 2026 — with the Downloads, Media and Only in Leonida sections added.",
+      "port": 8123,
+      "serverDir": "builds/june_24/VI_New/mirror",
+      "thumb": "landing/assets/thumbs/june_24.png"
+    },
+    {
+      "id": "pre_order_now",
+      "name": "Pre-Order Now",
+      "date": "2026-06-25",
+      "tag": "Pre-order live",
+      "description": "The site once pre-orders went live. The most complete capture in the archive so far.",
+      "port": 8124,
+      "serverDir": "builds/pre-order_now/VI_Backup_2026-06-25/mirror",
+      "thumb": "landing/assets/thumbs/pre_order_now.png"
+    }
+  ]
+}

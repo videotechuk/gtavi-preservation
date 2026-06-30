@@ -1,0 +1,24 @@
+.itiptr2{object-position:center;object-fit:contain;aspect-ratio:16/9;height:100%;display:flex;position:relative}
+.itiptr3{justify-content:left}
+.itiptr4{justify-content:right}
+.itiptr5{z-index:0;object-fit:cover;width:auto;max-width:200%;height:100%;transform:translate3D(var(--itiptr1), 0, 0) scale(var(--itiptr0));transition:object-position .2s ease-in-out;position:absolute;inset:0;-webkit-mask-position:0;mask-position:0;-webkit-mask-size:100%;mask-size:100%;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;-webkit-mask-origin:content-box;mask-origin:content-box}
+.itiptr4 .itiptr5{-webkit-mask-image:linear-gradient(90deg,#000 30%,#0000004d 72%,#0000 100%);mask-image:linear-gradient(90deg,#000 30%,#0000004d 72%,#0000 100%)}
+.itiptr3 .itiptr5{-webkit-mask-image:linear-gradient(-90deg,#000 30%,#0000004d 72%,#0000 100%);mask-image:linear-gradient(-90deg,#000 30%,#0000004d 72%,#0000 100%)}
+.itiptra{width:auto}
+.itiptrb{width:100%}
+.itiptrc{transform-origin:top}
+.itiptrd{transform-origin:50%}
+.itiptre{transform-origin:bottom}
+.itiptrf{width:100vh;height:100vh;overflow:hidden}
+.itiptri{--_1o3dgdn1:var(--_1nfc5st17);--_1o3dgdn0:#f976b0;--_1o3dgdn5:#f976b0;--_1o3dgdn4:var(--_1nfc5st17);--_1o3dgdn3:#f976b0;--_1o3dgdn2:var(--_1nfc5st17);--_1o3dgdn7:#f976b0;--_1o3dgdn6:var(--_1nfc5st17)}
+.itiptrf>button:hover{border-width:0}
+.itiptrf>button:focus-visible{border-width:0}
+.itiptrn{transform:scale(1)!important}
+.itiptrs{clip-path:polygon(0% 0%,96vh 0%,100% 100%,0% 100%)}
+.itiptrt{clip-path:polygon(4vh 0%,100% 0%,100% 100%,0% 100%)}
+.itiptru{display:none}
+.itiptrv{pointer-events:none;background:0 0;width:100vh;height:100vh;display:block;position:relative}
+@media (orientation:portrait){.itiptr2{aspect-ratio:3/2}}
+@media (min-width:768px){.itiptrz{width:auto}}
+@media (min-width:0) and (max-width:767.98px) and (orientation:landscape){.itiptr2{aspect-ratio:4/2}.itiptrz{width:auto}}
+@media (min-width:0) and (max-width:767.98px) and (orientation:portrait){.itiptrg{width:100vw;height:100%;position:sticky;left:0}.itiptrm{height:100vw}.itiptrs{clip-path:none}.itiptrv{width:100vw;height:100%;max-height:100vw;position:sticky;left:0}.itiptr11{display:none}}

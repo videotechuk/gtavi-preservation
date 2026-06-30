@@ -1,0 +1,15 @@
+# Local source captures (the original Node-server mirrors). These are large and
+# are the *source* for the static build; the deployable copy lives in docs/.
+# Leading slash anchors this to the repo root so it does NOT match docs/builds/.
+/builds/
+
+# Dependencies
+node_modules/
+**/node_modules/
+
+# OS / editor cruft
+Thumbs.db
+.DS_Store
+
+# Original archives
+*.rar
