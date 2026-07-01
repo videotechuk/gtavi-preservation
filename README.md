@@ -94,25 +94,27 @@ node build-static.js /gtavi-preservation
 
 This writes a self-contained `docs/` folder (what GitHub Pages serves):
 
-* copies each build's `site/` into `docs/builds/<id>/`
-* rewrites the captures' root-absolute `/VI/...` paths to
-  `/<repo>/builds/<id>/VI/...` so they work under the Pages subpath
-* injects a tiny runtime shim that fixes URLs the SPA builds on the fly and
-  reveals the page (the captures are Next.js apps whose own loading screen only
-  clears when served from their original `/VI` path)
-* generates the static landing page and copies the brand assets
+* copies each build's `site/` into `docs/builds/<id>/` **byte-for-byte** — no
+  rewriting of any captured file (true preservation)
+* generates `docs/sw.js`, a **service worker** that transparently maps the
+  captured app's absolute `/VI/...` requests back to the archived copy of
+  whichever build the requesting page belongs to
+* injects a small shim into each capture's HTML that registers the service
+  worker (reloading once on a cold first visit), fakes `location` to `/VI`
+  while the app boots — the captures are Next.js apps that only hydrate on
+  their original path — then restores the real URL
+* generates the static landing page (which pre-registers the service worker,
+  so entering a build needs no reload) and copies the brand assets
 
 Pages is configured to serve from the **`main` branch `/docs` folder**. Re-run the
 build, commit `docs/`, and push to update the live site.
 
-> **Fidelity note.** These captures are mirrors of Rockstar's *live, server-rendered*
-> Next.js app. Static hosting reproduces the landing page and the bulk of each
-> build's content, but some app-driven media can't run without the original
-> server — most notably the **Cover Art Day** hero, which is a video-only intro.
-> For a pixel-perfect view (videos and animations included), use the **local
-> launcher** (`START.bat`), which serves each build at its native `/VI` path. To
-> host with full fidelity you'd need a Node host (Render, Railway, a VPS, …)
-> running `launcher.js`, not static Pages.
+> **Why a service worker?** The captures' chunk loader matches loaded `<script>`
+> tags against their exact original `/VI/_next/...` URLs, so *any* URL rewriting
+> stalls hydration forever. Serving the original bytes and remapping requests
+> in-flight is the only static-hosting approach that lets the full app boot —
+> intro animation, scroll experience, menus and all. The only requirement is a
+> browser with service-worker support (all modern ones).
 
 ## Layout
 
